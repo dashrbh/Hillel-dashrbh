@@ -3,3 +3,6 @@ II. Create test cases and checklists.
 III. Manually test the core functionality.
 IV. Use AI as a supporting tool: provide it with the requirements and application context, ask it to suggest positive, negative, and boundary scenarios, review test-case coverage, and help analyze error messages. Manually verify AI-generated suggestions, refine them based on business logic, and do not treat AI conclusions as confirmed without factual verification.
 V. Record the defects found and include steps to reproduce them.
+
+Python Hello World:
+print("Hello, world!")
